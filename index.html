@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>องค์ประกอบของคอมพิวเตอร์</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+<div class="sidebar">
+    <h2>องค์ประกอบ<br>คอมพิวเตอร์</h2>
+    <ul>
+        <li><a href="#" onclick="showContent('home')"><i class="fas fa-house"></i>หน้าแรก</a></li>
+        <li><a href="#" onclick="showContent('cpu')"><i class="fas fa-microchip"></i>CPU</a></li>
+        <li><a href="#" onclick="showContent('ram')"><i class="fas fa-memory"></i>RAM</a></li>
+        <li><a href="#" onclick="showContent('storage')"><i class="fas fa-hard-drive"></i>Storage</a></li>
+        <li><a href="#" onclick="showContent('display')"><i class="fas fa-desktop"></i>อุปกรณ์แสดงผล</a></li>
+        <li><a href="#" onclick="showContent('input')"><i class="fas fa-keyboard"></i>อุปกรณ์รับข้อมูล</a></li>
+        <li><a href="#" onclick="showContent('network')"><i class="fas fa-network-wired"></i>ระบบเครือข่าย</a></li>
+        <li><a href="#" onclick="showContent('quiz')"><i class="fas fa-book"></i>แบบทดสอบ</a></li>
+        <li><a href="#" onclick="showContent('about')"><i class="fas fa-address-card"></i>ผู้จัดทำ</a></li>
+    </ul>
+</div>
+
+<div class="content">
+
+    <div id="home" class="page active">
+        <div class="card header-card">
+            <div class="card-text">
+                <h1>ยินดีต้อนรับ</h1>
+                <p>เลือกเมนูด้านซ้ายเพื่อศึกษาหัวข้อต่าง ๆ ขององค์ประกอบคอมพิวเตอร์</p>
+            </div>
+            <div class="card-img">
+                <img src="https://images.unsplash.com/photo-1587831990711-23ca6441447b?w=600" alt="Computer Set">
+            </div>
+        </div>
+    </div>
+
+    <div id="cpu" class="page">
+        <div class="card">
+            <h2>CPU (Central Processing Unit)</h2>
+            <img src="https://images.unsplash.com/photo-1591405351990-4726e331f141?w=600" alt="CPU">
+            <p><strong>CPU คือหน่วยประมวลผลกลาง</strong> ทำหน้าที่คำนวณ ประมวลผล และควบคุมการทำงานทั้งหมดของระบบคอมพิวเตอร์ เปรียบเสมือนสมองของเครื่อง</p>
+        </div>
+    </div>
+
+    <div id="ram" class="page">
+        <div class="card">
+            <h2>RAM (Random Access Memory)</h2>
+            <img src="https://images.unsplash.com/photo-1562976540-1502c2145186?w=600" alt="RAM">
+            <p><strong>RAM เป็นหน่วยความจำหลัก</strong> ใช้เก็บข้อมูลชั่วคราวระหว่างที่คอมพิวเตอร์กำลังทำงาน เพื่อให้ CPU เข้าถึงข้อมูลได้อย่างรวดเร็ว เมื่อปิดเครื่องข้อมูลจะหายไป</p>
+        </div>
+    </div>
+
+    <div id="storage" class="page">
+        <div class="card">
+            <h2>Storage (หน่วยจัดเก็บข้อมูล)</h2>
+            <img src="https://images.unsplash.com/photo-1618424181497-157f25b6ddd5?w=600" alt="Storage">
+            <p><strong>Storage เป็นอุปกรณ์จัดเก็บข้อมูลถาวร</strong> เช่น HDD (Hard Disk Drive) และ SSD (Solid State Drive) ใช้สำหรับบันทึกระบบปฏิบัติการ โปรแกรม และไฟล์งานต่างๆ โดยที่ข้อมูลจะไม่หายไปเมื่อปิดเครื่อง</p>
+        </div>
+    </div>
+
+    <div id="display" class="page">
+        <div class="card">
+            <h2>Output Devices (อุปกรณ์แสดงผล)</h2>
+            <img src="https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?w=600" alt="Display">
+            <p><strong>อุปกรณ์แสดงผล</strong> ทำหน้าที่นำผลลัพธ์ที่ได้จากการประมวลผลมาแสดงให้ผู้ใช้เห็น ตัวอย่างเช่น จอมอนิเตอร์ (Monitor), โปรเจคเตอร์ (Projector) และเครื่องพิมพ์ (Printer)</p>
+        </div>
+    </div>
+
+    <div id="input" class="page">
+        <div class="card">
+            <h2>Input Devices (อุปกรณ์รับข้อมูล)</h2>
+            <img src="https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=600" alt="Input Devices">
+            <p><strong>อุปกรณ์รับข้อมูล</strong> ทำหน้าที่รับคำสั่งหรือข้อมูลจากผู้ใช้เข้าสู่เครื่องคอมพิวเตอร์ ตัวอย่างเช่น แป้นพิมพ์ (Keyboard), เมาส์ (Mouse) และเครื่องสแกนเนอร์ (Scanner)</p>
+        </div>
+    </div>
+
+    <div id="network" class="page">
+        <div class="card">
+            <h2>Network System (ระบบเครือข่าย)</h2>
+            <img src="https://images.unsplash.com/photo-1544197150-b99a580bb7a8?w=600" alt="Network">
+            <p><strong>ระบบเครือข่าย</strong> ใช้เพื่อเชื่อมต่อคอมพิวเตอร์ตั้งแต่สองเครื่องขึ้นไปเข้าด้วยกัน ทำให้สามารถติดต่อสื่อสาร และแลกเปลี่ยนข้อมูลระหว่างกันได้อย่างรวดเร็ว</p>
+        </div>
+    </div>
+
+    <div id="quiz" class="page">
+        <div class="card quiz-card">
+            <h2><i class="fas fa-edit"></i> แบบทดสอบ</h2>
+            <div class="quiz-item"><p><strong>1. CPU ย่อมาจากอะไร?</strong></p></div>
+            <div class="quiz-item"><p><strong>2. RAM ทำหน้าที่อะไร?</strong></p></div>
+            <div class="quiz-item"><p><strong>3. SSD แตกต่างจาก HDD อย่างไร?</strong></p></div>
+        </div>
+    </div>
+
+    <div id="about" class="page">
+        <div class="card profile-card">
+            <div class="profile-avatar">
+                <i class="fas fa-user-circle"></i>
+            </div>
+            <h2>ผู้จัดทำ</h2>
+            <p><strong>ชื่อ :</strong>นายภัทรภณ วงค์อนุ</p>
+            <p><strong>รหัสนักศึกษา :</strong>1478600106928</p>
+        </div>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+<div class="card">
+    <h1><i class="fas fa-edit" style="color:#3b82f6;"></i> แบบทดสอบความรู้</h1>
+    
+    <div class="quiz-item">
+        <p>1. CPU ย่อมาจากคำว่าอะไร?</p>
+        <label><input type="radio" name="q1" value="A"> A) Computer Processing Unit</label><br>
+        <label><input type="radio" name="q1" value="B"> B) Central Processing Unit</label><br>
+        <label><input type="radio" name="q1" value="C"> C) Core Processing Unit</label>
+        <div id="ans-1" class="hidden-answer"><strong>เฉลย:</strong> B) Central Processing Unit (หน่วยประมวลผลกลาง ทำหน้าที่คิดและคำนวณเหมือนสมองกล)</div>
+    </div>
+
+    <div class="quiz-item">
+        <p>2. หน่วยความจำประเภทใดที่ข้อมูลจะหายไปทั้งหมดเมื่อเราปิดเครื่องคอมพิวเตอร์?</p>
+        <label><input type="radio" name="q2" value="A"> A) RAM</label><br>
+        <label><input type="radio" name="q2" value="B"> B) SSD</label><br>
+        <label><input type="radio" name="q2" value="C"> C) HDD</label>
+        <div id="ans-2" class="hidden-answer"><strong>เฉลย:</strong> A) RAM (เป็นหน่วยความจำหลักชั่วคราว ทำงานเฉพาะตอนมีกระแสไฟฟ้าเลี้ยงเท่านั้น)</div>
+    </div>
+
+    <div class="quiz-item">
+        <p>3. หากต้องการให้คอมพิวเตอร์เปิดเครื่องและเปิดโปรแกรมต่างๆ ได้อย่างรวดเร็ว ควรเลือกใช้สิ่งใด?</p>
+        <label><input type="radio" name="q3" value="A"> A) HDD (Hard Disk Drive)</label><br>
+        <label><input type="radio" name="q3" value="B"> B) SSD (Solid State Drive)</label><br>
+        <label><input type="radio" name="q3" value="C"> C) แผ่น CD-ROM</label>
+        <div id="ans-3" class="hidden-answer"><strong>เฉลย:</strong> B) SSD (Solid State Drive) (ใช้ชิปความจำอิเล็กทรอนิกส์ในการอ่าน-เขียนข้อมูล ทำให้มีความเร็วสูงกว่าระบบจานหมุนของ HDD มาก)</div>
+    </div>
+
+    <button class="btn-check" onclick="toggleAnswers()">ตรวจคำตอบ / แสดงเฉลย</button>
+</div>

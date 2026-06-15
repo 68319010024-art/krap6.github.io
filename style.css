@@ -1,0 +1,409 @@
+/* ========================================================
+   1.สไตล์ทั่วไป และ LAYOUT หลัก
+   ======================================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'ChulaCharas', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    display: flex;
+    background-color: #f0f4f8; /* พื้นหลังโทนฟ้า-เทาอ่อนตามตัวอย่าง */
+    color: #333;
+    min-height: 100vh;
+}
+
+/* Sidebar เมนูด้านซ้าย */
+.sidebar {
+    width: 260px;
+    height: 100vh;
+    background-color: #0b2240; /* สีกรมท่าเข้ม */
+    color: white;
+    padding: 20px 0;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 100;
+}
+
+.sidebar h2 {
+    text-align: center;
+    font-size: 22px;
+    margin-bottom: 30px;
+    line-height: 1.4;
+    font-weight: 600;
+    color: #ffffff;
+}
+
+.sidebar ul {
+    list-style: none;
+}
+
+.sidebar ul li a {
+    display: flex;
+    align-items: center;
+    color: #a5b4fc;
+    text-decoration: none;
+    padding: 15px 25px;
+    font-size: 16px;
+    transition: all 0.3s ease;
+}
+
+.sidebar ul li a i {
+    margin-right: 15px;
+    width: 20px;
+    text-align: center;
+}
+
+/* เอฟเฟกต์ปุ่มเมนูเมื่อเมาส์ชี้ หรือ กำลังเลือกหน้านั้นอยู่ */
+.sidebar ul li a:hover, 
+.sidebar ul li a.active-menu {
+    background-color: #1e3a8a;
+    color: white;
+}
+
+/* พื้นที่เนื้อหาด้านขวา */
+.content {
+    margin-left: 260px;
+    padding: 40px;
+    width: calc(100% - 260px);
+}
+
+/* จัดการแสดงผลหน้าเพจ (ซ่อนไว้ก่อน แล้วจะเปิดผ่าน JS) */
+.page {
+    display: none;
+}
+
+/* คลาสสับเปลี่ยนหน้าหลัก */
+.page.active {
+    display: block;
+}
+
+/* ========================================================
+   2. สไตล์สำหรับการ์ดเนื้อหา (ทุกๆ หัวข้ออุปกรณ์)
+   ======================================================== */
+.card {
+    background-color: white;
+    border-radius: 16px;
+    padding: 30px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+    max-width: 800px;
+    margin: 0 auto;
+    border: 1px solid #e2e8f0;
+}
+
+.card h1 {
+    color: #0b2240;
+    margin-bottom: 20px;
+    font-size: 26px;
+    border-bottom: 2px solid #f0f4f8;
+    padding-bottom: 10px;
+}
+
+.card img {
+    width: 100%;
+    max-height: 380px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+.card p {
+    font-size: 16px;
+    line-height: 1.8;
+    color: #475569;
+}
+
+.card ul {
+    margin-top: 10px;
+    margin-left: 20px;
+    color: #475569;
+}
+
+.card ul li {
+    margin-bottom: 8px;
+    line-height: 1.6;
+}
+
+/* ========================================================
+   3. สไตล์พิเศษสำหรับหน้ายินดีต้อนรับ (HOME)
+   ======================================================== */
+.welcome-banner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: linear-gradient(135deg, #ffffff 0%, #f8fafc 100%);
+    border-radius: 16px;
+    padding: 40px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+    border: 1px solid #e2e8f0;
+    margin: 0 auto 40px auto;
+    max-width: 900px;
+    gap: 30px;
+}
+
+.banner-text {
+    flex: 1.2;
+}
+
+.banner-text h1 {
+    font-size: 32px;
+    color: #0b2240;
+    margin-bottom: 15px;
+    font-weight: 700;
+}
+
+.banner-text p {
+    font-size: 16px;
+    line-height: 1.8;
+    color: #475569;
+    margin-bottom: 25px;
+}
+
+/* ปุ่มกดเริ่มเรียนรู้ */
+.btn-start {
+    background-color: #3b82f6;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    box-shadow: 0 4px 12px rgba(59, 130, 246, 0.3);
+}
+
+.btn-start:hover {
+    background-color: #1d4ed8;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(59, 130, 246, 0.4);
+}
+
+.banner-img {
+    flex: 0.8;
+    text-align: center;
+}
+
+.banner-img img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+.section-title {
+    max-width: 900px;
+    margin: 0 auto 20px auto;
+    font-size: 20px;
+    color: #1e293b;
+    font-weight: 600;
+}
+
+/* จัดระเบียบกล่อง Quick Cards ด้านล่างเป็นกริด */
+.overview-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.overview-item {
+    background-color: white;
+    padding: 25px 20px;
+    border-radius: 12px;
+    text-align: center;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.02);
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.overview-item:hover {
+    transform: translateY(-5px);
+    border-color: #3b82f6;
+    box-shadow: 0 10px 20px rgba(59, 130, 246, 0.1);
+}
+
+.overview-item i {
+    font-size: 36px;
+    color: #3b82f6;
+    margin-bottom: 15px;
+}
+
+.overview-item h3 {
+    font-size: 18px;
+    color: #0b2240;
+    margin-bottom: 8px;
+}
+
+.overview-item p {
+    font-size: 14px;
+    color: #64748b;
+}
+
+/* ========================================================
+   4. สไตล์หน้าแบบทดสอบ และ ผู้จัดทำ
+   ======================================================== */
+.quiz-item {
+    background-color: #f8fafc;
+    padding: 18px;
+    margin-bottom: 15px;
+    border-left: 5px solid #3b82f6;
+    border-radius: 0 8px 8px 0;
+}
+
+.quiz-item p {
+    font-weight: 600;
+    color: #1e293b;
+}
+
+.about-card {
+    text-align: center;
+    max-width: 450px;
+}
+
+.profile-avatar {
+    font-size: 80px;
+    color: #cbd5e1;
+    margin-bottom: 20px;
+}
+
+.about-card p {
+    font-size: 18px;
+    margin-bottom: 12px;
+    text-align: left;
+    padding-left: 20px;
+}
+
+/* รองรับหน้าจอเล็ก (Responsive) */
+@media (max-width: 768px) {
+    .welcome-banner {
+        flex-direction: column;
+        text-align: center;
+        padding: 30px 20px;
+    }
+    .btn-start {
+        margin: 0 auto;
+    }
+}
+/* ตกแต่งตัวเลือกในแบบทดสอบ */
+.quiz-item label {
+    display: inline-block;
+    margin: 8px 0;
+    cursor: pointer;
+    font-weight: normal;
+    color: #475569;
+}
+
+.quiz-item input[type="radio"] {
+    margin-right: 8px;
+}
+
+/* ซ่อนเฉลยไว้ในตอนแรก */
+.hidden-answer {
+    display: none;
+    margin-top: 12px;
+    padding: 10px 15px;
+    background-color: #f0fdf4;
+    border-left: 4px solid #22c55e;
+    color: #166534;
+    border-radius: 0 6px 6px 0;
+    font-size: 14px;
+}
+
+/* คลาสที่จะใช้ดึงให้เฉลยแสดงผลออกมาร่วมกับ JS */
+.hidden-answer.show {
+    display: block;
+}
+
+/* ปุ่มตรวจคำตอบ */
+.btn-check {
+    background-color: #10b981;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.3s;
+    margin-top: 15px;
+    width: 100%;
+}
+
+.btn-check:hover {
+    background-color: #059669;
+}
+/* ========================================================
+   สไตล์เฉพาะสำหรับระบบแบบทดสอบในหน้า Quiz
+   ======================================================== */
+.quiz-item {
+    background-color: #f8fafc;
+    padding: 18px;
+    margin-bottom: 20px;
+    border-left: 5px solid #3b82f6;
+    border-radius: 0 8px 8px 0;
+}
+
+.quiz-item p {
+    font-weight: 600;
+    color: #1e293b;
+    margin-bottom: 10px;
+}
+
+.quiz-item label {
+    display: inline-block;
+    margin: 6px 0;
+    cursor: pointer;
+    font-weight: normal;
+    color: #475569;
+}
+
+.quiz-item input[type="radio"] {
+    margin-right: 8px;
+}
+
+/* ซ่อนกล่องเฉลยไว้ก่อนในตอนแรก */
+.hidden-answer {
+    display: none;
+    margin-top: 12px;
+    padding: 12px 15px;
+    background-color: #f0fdf4;
+    border-left: 4px solid #22c55e;
+    color: #166534;
+    border-radius: 0 6px 6px 0;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+/* คลาสที่จะถูก JS สั่งเปิดให้แสดงเฉลย */
+.hidden-answer.show {
+    display: block;
+}
+
+/* ปุ่มตรวจคำตอบ */
+.btn-check {
+    background-color: #10b981;
+    color: white;
+    border: none;
+    padding: 14px 24px;
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+    margin-top: 10px;
+    width: 100%;
+}
+
+.btn-check:hover {
+    background-color: #059669;
+}
